@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 53" width="180" height="53">
+  <rect width="180" height="53" rx="8" fill="#000"/>
+  <rect x="0.75" y="0.75" width="178.5" height="51.5" rx="7.25" fill="none" stroke="#A6A6A6" stroke-width="0.75"/>
+  <!-- Play triangle -->
+  <g transform="translate(14, 11)">
+    <defs>
+      <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#00C3FF"/>
+        <stop offset=".3" stop-color="#00E87E"/>
+        <stop offset=".6" stop-color="#FFDE00"/>
+        <stop offset="1" stop-color="#FF3A44"/>
+      </linearGradient>
+    </defs>
+    <path d="M2 0.5L22 15.5L2 30.5V0.5Z" fill="url(#a)" opacity="0.9"/>
+  </g>
+  <!-- Text -->
+  <text fill="#fff" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="8" x="42" y="17">GET IT ON</text>
+  <text fill="#fff" font-family="-apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="500" x="42" y="37">Google Play</text>
+</svg>
